@@ -1,0 +1,13 @@
+{
+  "name": "Baheez General Trading & Construction",
+  "short_name": "Baheez",
+  "description": "Kirkuk-based contractor delivering water, buildings, power, oil-field and GREE central-cooling infrastructure since 2008.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F2036",
+  "theme_color": "#0F2036",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

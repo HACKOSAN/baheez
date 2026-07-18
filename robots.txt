@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://baheezcompany.com/sitemap.xml
